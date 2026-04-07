@@ -51,16 +51,18 @@
     background: var(--orange); color: #fff;
     padding: 14px 24px; border-radius: 100px;
     font-size: 15px; font-weight: 500; letter-spacing: -0.2px;
-    opacity: 0.75; cursor: default; user-select: none;
+    text-decoration: none; transition: opacity 0.18s;
   }
+  .btn-coming-soon:hover { opacity: 0.85; }
   .btn-soon-dark {
     display: inline-flex; align-items: center; gap: 8px;
     background: #000; color: #fff;
     padding: 14px 24px; border-radius: 100px;
     font-size: 15px; font-weight: 500; letter-spacing: -0.2px;
-    opacity: 0.75; cursor: default; user-select: none;
+    text-decoration: none; transition: opacity 0.18s;
     position: relative;
   }
+  .btn-soon-dark:hover { opacity: 0.9; }
 
   /* HERO */
   .hero { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 100px 48px 80px; position: relative; overflow: hidden; }
@@ -215,17 +217,17 @@
 
 
 <nav>
-  <a href="#" class="nav-logo"><svg width="28" height="28" viewBox="0 0 32 32" fill="none"><rect x="4" y="11" width="24" height="14" rx="3" fill="#2a2a2a" stroke="rgba(255,255,255,0.12)" stroke-width="1"/><rect x="2" y="7" width="24" height="14" rx="3" fill="#3a3a3a" stroke="rgba(255,255,255,0.18)" stroke-width="1"/><circle cx="22" cy="11" r="3" fill="#FF4D00"/></svg><span class="nav-wordmark">Slate</span></a>
+  <a href="#" class="nav-logo"><svg width="28" height="28" viewBox="0 0 32 32" fill="none"><rect x="4" y="11" width="24" height="14" rx="3" fill="#2a2a2a" stroke="rgba(255,255,255,0.12)" stroke-width="1"/><rect x="2" y="7" width="24" height="14" rx="3" fill="#3a3a3a" stroke="rgba(255,255,255,0.18)" stroke-width="1"/><circle cx="22" cy="11" r="3" fill="#FF4D00"/></svg><span class="nav-wordmark">Slate Cards</span></a>
   <div class="nav-right">
     <div class="nav-links">
       <a href="#how-it-works">How it works</a>
       <a href="#features">Features</a>
       <a href="about.html">About</a>
     </div>
-    <div class="nav-cta nav-cta-soon">
+    <a class="nav-cta" href="https://apps.apple.com/us/app/slate-cards/id6761634253" target="_blank" rel="noopener">
   <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
-  Coming Soon
-</div>
+  Download on iOS
+</a>
   </div>
 </nav>
 
@@ -235,14 +237,14 @@
   <div class="hero-glow"></div>
   <div class="hero-inner">
     <div class="hero-text">
-      <div class="hero-eyebrow"><span class="eyebrow-dot"></span>Coming to iOS</div>
+      <div class="hero-eyebrow"><span class="eyebrow-dot"></span>Now available on iOS</div>
       <h1 class="hero-headline">Stop leaving<br>rewards <em>on the</em><br><em>table.</em></h1>
       <p class="hero-sub">Slate tells you exactly which credit card to use before every purchase. Set up in 30 seconds.</p>
       <div class="hero-actions">
-        <div class="btn-coming-soon">
+        <a class="btn-coming-soon" href="https://apps.apple.com/us/app/slate-cards/id6761634253" target="_blank" rel="noopener">
   <svg viewBox="0 0 24 24" fill="currentColor" style="width:18px;height:18px;"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
-  Coming Soon to the App Store
-</div>
+  Download on iOS
+</a>
         <span class="hero-note">Free · No account needed</span>
       </div>
     </div>
@@ -400,11 +402,11 @@
 <div class="fcta-wrap">
   <div class="fcta">
     <h2 class="fcta-title">Your cards are already working.<br>Are you?</h2>
-    <p class="fcta-sub">Coming soon to the App Store. Free download, no account needed.</p>
-    <div class="btn-soon-dark">
+    <p class="fcta-sub">Free download, no account needed.</p>
+    <a class="btn-soon-dark" href="https://apps.apple.com/us/app/slate-cards/id6761634253" target="_blank" rel="noopener">
   <svg viewBox="0 0 24 24" fill="currentColor" style="width:18px;height:18px;"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
-  Coming Soon to the App Store
-</div>
+  Download on iOS
+</a>
   </div>
 </div>
 
